@@ -1,0 +1,9 @@
+# Local environment and private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+secrets.json
